@@ -43,6 +43,13 @@
 
     <div class="container-sm mt-5">
         <h1 class="display-1 mt-4">ORPHE-CORE.py</h1>
+        <div class="alert alert-warning ms-4" role="alert">
+            <strong>このライブラリは非推奨になります。</strong>
+            今後は、ORPHE CORE と ORPHE INSOLE の両方に対応した後継の
+            <a class="alert-link" href="https://github.com/Orphe-OSS/ORPHE-CORE-INSOLE.py">ORPHE-CORE-INSOLE.py</a> をご利用ください。<br>
+            既存のコードは、<code>from orphe_core import Orphe</code> を
+            <code>from orphe_core_insole.compat.orphe_core import Orphe</code> に変えると移行できます。
+        </div>
         <section class="ms-4">
             <p>
                 ORPHE-CORE.pyはORPHE CORE Module (以後コアモジュールと呼びます)を python から制御するためのライブラリです。

@@ -1,4 +1,9 @@
 # ORPHE-CORE.py
+> [!WARNING]
+> **このライブラリは非推奨になります。** 今後は、ORPHE CORE と ORPHE INSOLE の両方に対応した後継の [ORPHE-CORE-INSOLE.py](https://github.com/Orphe-OSS/ORPHE-CORE-INSOLE.py) をご利用ください。
+>
+> 既存のコードは、`from orphe_core import Orphe` を `from orphe_core_insole.compat.orphe_core import Orphe` に変えると移行できます。
+
 Happy hacking for ORPHE CORE with python!!
 
 https://github.com/Orphe-OSS/ORPHE-CORE.py/assets/1846131/03c5f199-9a54-4307-a014-56b48d3ba373
